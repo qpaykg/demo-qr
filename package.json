@@ -1,0 +1,20 @@
+{
+  "name": "@qpay/demo-qr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generate non-payable QPay demo QR codes locally.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "demo-qr.png"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
